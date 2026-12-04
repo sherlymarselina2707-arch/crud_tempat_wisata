@@ -1,0 +1,43 @@
+/* Tampilan dasar aplikasi */
+body {
+  background-color: #f4f7f6;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Tampilan card */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Tampilan tabel */
+.table {
+  vertical-align: middle;
+}
+
+.table th {
+  text-align: center;
+}
+
+/* Ukuran foto tempat wisata di tabel & halaman edit */
+.img-wisata {
+  width: 100px !important;
+  height: 70px !important;
+  object-fit: cover !important;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+}
+
+.img-preview {
+  width: 150px !important;
+  height: 100px !important;
+  object-fit: cover !important;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+}
+
+/* Tampilan tombol & input */
+.btn,
+.form-control {
+  border-radius: 7px;
+}
